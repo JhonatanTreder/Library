@@ -1,9 +1,0 @@
-body{
-    margin: 0px;
-    padding: 0px;
-}
-
-.mainContainer{
-    display: flex;
-    justify-content: space-between;
-}
