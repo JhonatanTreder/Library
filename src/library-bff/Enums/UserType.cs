@@ -1,4 +1,4 @@
-﻿namespace API.Enum
+﻿namespace API.Enums
 {
     public enum UserType
     {

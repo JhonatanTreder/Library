@@ -1,5 +1,6 @@
 using API.Context;
 using API.Models;
+using API.Modules.IdentityAccess.Infraestructure.Seeders;
 using API.Repositories;
 using API.Repositories.Interfaces;
 using API.Services;
@@ -178,6 +179,14 @@ builder.Services.AddCors(options =>
 });
 
 var app = builder.Build();
+
+
+using (var scope = app.Services.CreateScope())
+{
+    var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole<Guid>>>();
+    await RoleSeeder.SeedRoleAsync(roleManager);
+}
+
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

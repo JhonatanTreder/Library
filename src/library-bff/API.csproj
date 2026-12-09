@@ -30,6 +30,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Folder Include="Modules\IdentityAccess\Domain\" />
+    <Folder Include="Modules\IdentityAccess\Application\" />
     <Folder Include="wwwroot\" />
   </ItemGroup>
 

@@ -1,4 +1,4 @@
-﻿namespace API.Enum.Responses
+﻿namespace API.Enums.Responses
 {
     public enum RepositoryStatus
     {
