@@ -1,6 +1,6 @@
 ﻿using API.DTOs.Responses;
 using API.DTOs.User;
-using API.Enum.Responses;
+using API.Enums.Responses;
 
 namespace API.Repositories.Interfaces
 {

@@ -1,5 +1,5 @@
 ﻿using API.DTOs.Authentication;
-using API.Enum.Responses;
+using API.Enums.Responses;
 
 namespace API.Services.Interfaces
 {

@@ -2,8 +2,8 @@
 using API.DTOs.BookDTOs;
 using API.DTOs.Pagination;
 using API.DTOs.Responses;
-using API.Enum;
-using API.Enum.Responses;
+using API.Enums;
+using API.Enums.Responses;
 using API.Models;
 using API.Pagination;
 using API.Repositories.Interfaces;

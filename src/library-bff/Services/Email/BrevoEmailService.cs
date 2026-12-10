@@ -1,5 +1,5 @@
 ﻿using API.DTOs.Authentication;
-using API.Enum.Responses;
+using API.Enums.Responses;
 using API.Models;
 using API.Services.Interfaces;
 using Microsoft.AspNetCore.Identity;

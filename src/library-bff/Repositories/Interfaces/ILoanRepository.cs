@@ -1,6 +1,6 @@
 ﻿using API.DTOs.Loan;
 using API.DTOs.Responses;
-using API.Enum.Responses;
+using API.Enums.Responses;
 using API.Models;
 
 namespace API.Repositories.Interfaces

@@ -3,7 +3,7 @@ using Amazon.Runtime;
 using Amazon.SimpleNotificationService;
 using Amazon.SimpleNotificationService.Model;
 using API.DTOs.Authentication;
-using API.Enum.Responses;
+using API.Enums.Responses;
 using API.Models;
 using API.Services.Interfaces;
 using API.Utils.Validators;

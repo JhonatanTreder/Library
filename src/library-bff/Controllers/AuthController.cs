@@ -4,7 +4,7 @@ using API.DTOs.Authentication.Password;
 using API.DTOs.Authentication.PhoneNumber;
 using API.DTOs.Responses;
 using API.DTOs.Token;
-using API.Enum.Responses;
+using API.Enums.Responses;
 using API.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;

@@ -1,4 +1,4 @@
-﻿using API.Enum;
+﻿using API.Enums;
 using System.ComponentModel.DataAnnotations;
 
 namespace API.DTOs.Loan

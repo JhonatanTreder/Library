@@ -1,7 +1,7 @@
 ﻿using API.DTOs.Responses;
 using API.DTOs.User;
-using API.Enum;
-using API.Enum.Responses;
+using API.Enums;
+using API.Enums.Responses;
 using API.Models;
 using API.Repositories.Interfaces;
 using API.Utils.Validators;

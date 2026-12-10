@@ -1,4 +1,4 @@
-﻿using API.Enum;
+﻿using API.Enums;
 using Microsoft.AspNetCore.Identity;
 
 namespace API.DTOs.User

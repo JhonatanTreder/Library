@@ -5,7 +5,7 @@ using API.DTOs.Authentication.PhoneNumber;
 using API.DTOs.Responses;
 using API.DTOs.Token;
 using API.DTOs.User;
-using API.Enum.Responses;
+using API.Enums.Responses;
 
 namespace API.Services.Interfaces
 {

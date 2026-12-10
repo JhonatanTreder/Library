@@ -1,4 +1,4 @@
-﻿using API.Enum;
+﻿using API.Enums;
 
 namespace API.DTOs.BookDTOs
 {

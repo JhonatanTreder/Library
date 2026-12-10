@@ -1,8 +1,8 @@
 ﻿using API.Context;
 using API.DTOs.EventDTOs;
 using API.DTOs.Responses;
-using API.Enum;
-using API.Enum.Responses;
+using API.Enums;
+using API.Enums.Responses;
 using API.Models;
 using API.Repositories.Interfaces;
 using Microsoft.EntityFrameworkCore;

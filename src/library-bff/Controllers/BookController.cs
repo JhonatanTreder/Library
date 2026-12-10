@@ -1,7 +1,7 @@
 ﻿using API.DTOs.BookDTOs;
 using API.DTOs.Responses;
-using API.Enum;
-using API.Enum.Responses;
+using API.Enums;
+using API.Enums.Responses;
 using API.Pagination;
 using API.Repositories.Interfaces;
 using Microsoft.AspNetCore.Authorization;

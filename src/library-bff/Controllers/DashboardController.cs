@@ -1,6 +1,6 @@
 ﻿using API.DTOs.Dashboard;
 using API.DTOs.Responses;
-using API.Enum.Responses;
+using API.Enums.Responses;
 using API.Repositories.Interfaces;
 using API.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;

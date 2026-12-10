@@ -1,4 +1,4 @@
-﻿using API.Enum;
+﻿using API.Enums;
 using Microsoft.AspNetCore.Identity;
 using System.ComponentModel.DataAnnotations;
 using Twilio.Rest.Video.V1.Room.Participant;
